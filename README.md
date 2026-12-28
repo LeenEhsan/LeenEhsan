@@ -1,6 +1,6 @@
 # Hi, I'm Leen Alsulimani
 
-**Software Engineering graduate from the University of Jeddah.** I build full-stack web applications with Python, Node.js and React, with a focus on AI-powered features and clear, usable interfaces.
+**Software Engineering graduate from the University of Jeddah.** I build web applications with Python, Flask and React, with a focus on AI-powered features and clear, usable interfaces.
 
 Based in Jeddah, Saudi Arabia, and open to software engineering roles.
 
