@@ -6,6 +6,11 @@ Based in Jeddah, Saudi Arabia, and open to software engineering roles.
 
 ## Featured projects
 
+### [WattCast: electricity consumption forecasting](https://github.com/LeenEhsan/wattcast)
+A web app that estimates electricity consumption for 13 Saudi cities from weather forecasts, with dashboards, a map and exportable reports. Final project of my Software Engineering internship at Saudi Electricity Company.
+
+`Python` `Flask` `scikit-learn` `Pandas` `SQLite`
+
 ### [SafeDriveAI: driver drowsiness detection](https://github.com/LeenEhsan/SafeDriveAI)
 A real-time system that detects eye closure, yawning and head drop from a camera feed, then alerts the driver. Team project with [Layla Kamal](https://github.com/LaylaKamal). I built the Flask app, the live dashboard and the trip reports, and helped improve the fatigue detection.
 
