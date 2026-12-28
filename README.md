@@ -22,7 +22,7 @@ An Arabic dashboard for reviewing medical, insurance and drug records, with rule
 `React` `TypeScript` `FastAPI` `PostgreSQL` `Tailwind CSS`
 
 ### [LRS: truck space marketplace](https://github.com/LeenEhsan/logistical-rental-space)
-A marketplace where truck owners rent out unused space, with booking, real-time price negotiation and shipment tracking. Team project.
+A marketplace where truck owners rent out unused space, with booking, real-time price negotiation and shipment tracking. Team project. I built the frontend.
 
 `Node.js` `Express` `Socket.IO` `MySQL` `JavaScript`
 
