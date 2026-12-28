@@ -2,7 +2,7 @@
 
 **Software Engineering graduate from the University of Jeddah.** I build web applications with Python, Flask and React, with a focus on AI-powered features and clear, usable interfaces.
 
-Based in Jeddah, Saudi Arabia, and open to software engineering roles.
+Based in Jeddah, Saudi Arabia, and open to software engineering roles. See my work in detail on [my portfolio website](https://leenehsan.github.io).
 
 ## Featured projects
 
@@ -27,7 +27,7 @@ A marketplace where truck owners rent out unused space, with booking, real-time 
 `Node.js` `Express` `Socket.IO` `MySQL` `JavaScript`
 
 ### [Pure Sky: airline waste dashboard](https://github.com/LeenEhsan/ai-airline-waste-dashboard)
-A frontend prototype for tracking airline waste, comparing flights and monitoring smart bins, using sample data.
+A frontend prototype for tracking airline waste, comparing flights and monitoring smart bins, using sample data. Hackathon team project. I was responsible for the frontend and the UI/UX design.
 
 `Next.js` `React` `TypeScript` `Tailwind CSS` `Recharts`
 
