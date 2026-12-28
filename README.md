@@ -36,3 +36,8 @@ A frontend prototype for tracking airline waste, comparing flights and monitorin
 | Databases | MySQL, PostgreSQL, SQLite |
 | Data and AI | scikit-learn, Pandas, NumPy, OpenCV, MediaPipe |
 | Ways of working | Git, GitHub, Jira, Agile |
+
+## Contact
+
+- Email: [leensulimani@outlook.sa](mailto:leensulimani@outlook.sa)
+- LinkedIn: [leen-alsulimani](https://www.linkedin.com/in/leen-alsulimani-a16b28365)
