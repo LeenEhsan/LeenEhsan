@@ -17,12 +17,12 @@ A real-time system that detects eye closure, yawning and head drop from a camera
 `Python` `Flask` `OpenCV` `MediaPipe` `JavaScript`
 
 ### [Haseef: healthcare oversight dashboard](https://github.com/LeenEhsan/Haseef)
-An Arabic dashboard for reviewing medical, insurance and drug records, with rule-based flags for unusual entries. Team project with [Layan Alshehri](https://github.com/laya1n). I worked on the frontend pages and the medical records API.
+An Arabic dashboard for reviewing medical, insurance and drug records, with rule-based flags for unusual entries. Team project with [Layan Alshehri](https://github.com/laya1n). I designed the interface in Figma, and worked on the frontend pages and the medical records API.
 
 `React` `TypeScript` `FastAPI` `PostgreSQL` `Tailwind CSS`
 
 ### [LRS: truck space marketplace](https://github.com/LeenEhsan/logistical-rental-space)
-A marketplace where truck owners rent out unused space, with booking, real-time price negotiation and shipment tracking. Team project. I built the frontend.
+A marketplace where truck owners rent out unused space, with booking, real-time price negotiation and shipment tracking. Team project. I designed the interface in Figma and built the frontend.
 
 `Node.js` `Express` `Socket.IO` `MySQL` `JavaScript`
 
